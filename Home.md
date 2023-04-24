@@ -1,5 +1,6 @@
 These exercises are done using the dataset from this video: https://www.youtube.com/watch?v=7S_tz1z_5bA
-and can be downloaded here https://bit.ly/3rvtqdO
+
+and can be downloaded here: https://bit.ly/3rvtqdO
 
 These are exercises I have worked on to expand my knowledge of SQL and I thought it may be useful to document them here!
 
